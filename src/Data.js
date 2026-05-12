@@ -3,6 +3,8 @@ const products = [
   { id: 2, title: "Book 2", price: 150,qty:1  },
   { id: 3, title: "Book 3", price: 200 ,qty:1 },
   { id: 3, title: "Book 3", price: 200 ,qty:1 },
+  { id: 3, title: "Book 3", price: 200 ,qty:1 },
+  
 ];
 
 export default products;
